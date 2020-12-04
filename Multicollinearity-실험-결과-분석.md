@@ -15,12 +15,12 @@ Multicollinearity 실험 결과 분석해주는 툴이다.
     [https://github.com/ISEL-HGU/IntegratedDPModel/blob/master/src/main/java/edu/handong/csee/isel/analysis/CompareApproachesBasedOnMulticollinearity.java](https://github.com/ISEL-HGU/IntegratedDPModel/blob/master/src/main/java/edu/handong/csee/isel/analysis/CompareApproachesBasedOnMulticollinearity.java)
 
     1. 서버에 실험 결과가 나오면 cat 명령어로 None_PCA_VIF 파일과 VCRR 파일을 합쳐서 *_total_results.csv 파일로 만들기.
-    2. 42~52 line만 돌려야 하는데 오래 걸려서 서버에서 돌리는 걸 추천함. (5으로 표시된 파일이 만들어질 것임)
+    2. 42\~52 line만 돌려야 하는데 오래 걸려서 서버에서 돌리는 걸 추천함. (5으로 표시된 파일이 만들어질 것임)
 3. 다중공선성이 있는 인스턴스들에서 각 베이스라인의 평균값과 평균랭킹을 분석해주기
 
     [https://github.com/ISEL-HGU/IntegratedDPModel/blob/master/src/main/java/edu/handong/csee/isel/analysis/CompareApproachesBasedOnMulticollinearity.java](https://github.com/ISEL-HGU/IntegratedDPModel/blob/master/src/main/java/edu/handong/csee/isel/analysis/CompareApproachesBasedOnMulticollinearity.java)
 
-    1. 42~52 line 주석처리하고 59~82 line 주석 풀어서 로컬에서 실행시키면 된다. (6,7,8,9로 표기된 파일이 만들어질 것임)
+    1. 42\~52 line 주석처리하고 59\~82 line 주석 풀어서 로컬에서 실행시키면 된다. (6,7,8,9로 표기된 파일이 만들어질 것임)
 4. 논문에 실을 수 있는 결과 테이블로 만들어주기 
 
     [https://github.com/ISEL-HGU/IntegratedDPModel/blob/master/src/main/java/edu/handong/csee/isel/analysis/MakeBaselinesOfResultsCSV.java](https://github.com/ISEL-HGU/IntegratedDPModel/blob/master/src/main/java/edu/handong/csee/isel/analysis/MakeBaselinesOfResultsCSV.java)
