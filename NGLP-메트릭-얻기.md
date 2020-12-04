@@ -4,7 +4,7 @@ NGLP metric 구하기 위한 툴이다. git show 명령어를 통해 반환되�
 
 # Manual script steps
 
-1. git clone [project address]
+1. `git clone https://github.com/ISEL-HGU/IntegratedDPModel.git`
 2. [https://github.com/ISEL-HGU/IntegratedDPModel/tree/master/Ngram/src](https://github.com/ISEL-HGU/IntegratedDPModel/tree/master/Ngram/src) 아래에 있는 코드를 다음과 같은 명렁어로 실행시킨다.  (python version: 3.7.3 에서 실행되었음)
 
     ```python
