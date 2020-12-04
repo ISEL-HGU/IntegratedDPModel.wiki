@@ -4,7 +4,7 @@
 
 # Manual script steps
 
-1. git clone [project address]
+1. `git clone https://github.com/ISEL-HGU/MulticollinearityExpTool.git`
 2. `gradle distzip` 
 3. `unzip build/distributions/MulticollinearityExpTool.zip`
 4. `cd MulticollinearityExpTool/bin/` 하기. 그 아래 `multisearch_None_PCA_VIF_Eval.sh`와 `multisearch_VCRR_Eval.sh` 실행시킨다.
@@ -13,7 +13,7 @@
 # Options
 
 ```
-usage: EJTool -c <csv file location> -d <data unbalancing mode> [-e
+usage: MulticollinearityExpTool -c <csv file location> -d <data unbalancing mode> [-e
        <MultiSearch Evaluation option>] -f <the number of cross-validation
        folds> [-h] -i <number of cross-validation iterations> -m <machine
        learning model> -o <path> -p <thread pool size> -s <file> -t
