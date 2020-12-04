@@ -9,7 +9,7 @@
     - conda version: 4.8.3
     - pytorch version: 1.4.0
     - GPU 사용
-2. git clone [project address]
+2. `git clone https://github.com/ISEL-HGU/LSTMCrossEntropyMetricExtractor.git`
 3. `LSTMCrossEntropyMetricExtractor/run_GPU0_line_single.sh` 와 같이 스크립트들을 실행시킨다.
 
     ```bash
