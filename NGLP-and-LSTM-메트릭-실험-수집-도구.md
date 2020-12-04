@@ -4,7 +4,7 @@
 
 # Manual script steps
 
-1. git clone [project address]
+1. git clone https://github.com/ISEL-HGU/SurprisedBasedMetricsExpDataExtractor.git
 2. `cd SurprisedBasedMetricsExpDataExtractor`
 3. `gradle distzip` 
 4. `unzip build/distributions/BugPatchCollector.zip`
